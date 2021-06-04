@@ -1,8 +1,8 @@
-### all of these mock up are good, you don't need to send me a rendered artwork for mock up!
+### all of these mock up are good, sketches are fine for mock up
 
 ***
 
-mock up by ducclord > [finished code 1](https://toyhou.se/10800739.ducclord-world) [finished code 2](https://toyhou.se/10800807.ducclord-world)
+mock up by ducclord > [finished code 1](https://toyhou.se/10800739.ducclord-world) / [finished code 2](https://toyhou.se/10800807.ducclord-world)
 ![image](https://user-images.githubusercontent.com/57017577/120543592-c6351d80-c3ec-11eb-83cf-5c4402ccc679.png)
 
 ***
