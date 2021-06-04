@@ -12,7 +12,7 @@ mock up by KaeSera > [finished code](https://toyhou.se/10617385.kaesera-characte
 
 ***
 
-mock up by Y0LKTEA > [finished code]([https://toyhou.se/7268624.gardina-world)
+mock up by Y0LKTEA > [finished code](https://toyhou.se/7268624.gardina-world)
 ![image](https://cdn.discordapp.com/attachments/849706233099190321/849738134564503572/unknown.png)
 
 ***
